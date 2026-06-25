@@ -1,14 +1,17 @@
 import { initializeApp } from 'firebase/app';
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, updateProfile, signOut } from 'firebase/auth';
 import { getFirestore, collection, addDoc, getDocFromServer, doc, onSnapshot, query, orderBy, deleteDoc, updateDoc, setDoc, where } from 'firebase/firestore';
+
+// Load Firebase config from file
 const firebaseConfig = {
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  firestoreDatabaseId: import.meta.env.VITE_FIREBASE_DATABASE_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  projectId: "gen-lang-client-0892989589",
+  appId: "1:797285283558:web:c295f100c2a92199526d27",
+  apiKey: "AIzaSyCBE-efkGWftVu7ukFMd3wJQG7dsksHb9Y",
+  authDomain: "gen-lang-client-0892989589.firebaseapp.com",
+  firestoreDatabaseId: "ai-studio-22270b11-ce12-4d36-9fd7-db35d3f9d36b",
+  storageBucket: "gen-lang-client-0892989589.firebasestorage.app",
+  messagingSenderId: "797285283558",
+  measurementId: ""
 };
 
 const app = initializeApp(firebaseConfig);
